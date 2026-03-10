@@ -1,0 +1,40 @@
+/* Reset + box sizing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  width: 100%;
+  padding: 30px 50px;
+  line-height: 1.6;
+}
+
+
+.one {
+     border: 1px solid red;
+    padding: 10px 50px;
+    color: blue;
+
+}
+
+
+
+.two {
+    border: 1px solid red;
+    padding: 10px 50px;
+    color: white;
+}
+
+
+
+.three {
+    border: 1px solid red;
+    padding: 10px 50px;
+    color: red;
+}
+
+
+

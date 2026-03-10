@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  background: #e0e0e0; /* grey background like your design */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.grid-container {
+  display: grid;
+  gap: 10px;
+  padding: 5px;
+  height: 100vh;
+  /* grid-template-columns: repeat(4, 1fr); */
+
+  grid-template-areas:
+    "header header header header"
+    "box1   box2   three   sidebar"
+    "main   main   main   sidebar"
+    "footer footer footer footer";
+}
+
+/* Assign grid areas */
+header {
+  grid-area: header;
+}
+.sm-box--1 {
+  grid-area: box1;
+}
+.sm-box--2 {
+  grid-area: box2;
+}
+.sm-box--3 {
+  grid-area: three;
+}
+aside {
+  grid-area: sidebar;
+}
+article {
+  grid-area: main;
+}
+footer {
+  grid-area: footer;
+}
+
+/* Pink boxes like your UI */
+
+header,
+.sm-box,
+aside,
+article,
+footer {
+  background: red; /* pink color */
+  color: white;
+  padding: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+
